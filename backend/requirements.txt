@@ -1,0 +1,8 @@
+# Framework do tworzenia API i obsługi żądań HTTP
+fastapi==0.141.1
+
+# Biblioteka do tworzenia modeli i obsługi bazy danych
+sqlmodel==0.0.51
+
+# Serwer umożliwiający uruchomienie aplikacji FastAPI
+uvicorn==0.52.1
